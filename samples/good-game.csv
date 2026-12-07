@@ -1,0 +1,8 @@
+gid,inning,top_bot,vis_home,score_v,score_h,balls,strikes,count,pitches,nump,pa,outs_pre,outs_post,runs
+TST202501010,1,0,0,0,0,1,1,11,CBX,3,1,0,1,0
+TST202501010,1,0,0,0,0,0,2,2,SFS,3,1,1,2,0
+TST202501010,1,0,0,0,0,1,2,12,FVCX,3,1,2,3,4
+TST202501010,1,1,1,4,0,2,2,22,BBACC,4,1,0,0,0
+TST202501010,1,1,1,4,0,3,0,30,VVVV,0,1,0,0,1
+TST202501010,1,1,1,4,1,3,0,30,BBBB,4,1,0,0,0
+TST202501010,1,1,1,4,1,1,1,11,CBX,3,1,0,0,0
